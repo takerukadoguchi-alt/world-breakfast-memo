@@ -25,7 +25,7 @@ https://takerukadoguchi-alt.github.io/world-breakfast-memo/
 
 ## ⑦フリー項目（感想、シェアしたいこと等なんでも）
 - [感想]
-  - 世界の朝ごはんを眺めているだけで楽しく、作りながらお腹がすきました。
+  - 100カ国訪れて、全ての国の朝食を食べたい
 - [参考記事]
   - 1. [localStorage と JSON で複数データを保存する](http://www.webopixel.net/javascript/91.html)
   - 2. [写真：Wikimedia Commons](https://commons.wikimedia.org/)（各写真の右下リンクから出典ページを確認できます）／国旗：[flagcdn.com](https://flagcdn.com/)
